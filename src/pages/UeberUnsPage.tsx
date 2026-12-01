@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { ArrowLeft, Users, MapPin, Calendar, ChevronRight } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { serviceCatalog } from '../data/serviceCatalog';
+import amarImg from '../assets/images/amar_bektasevic.jpg';
 
 export function UeberUnsPage() {
   const { language, t } = useLanguage();
@@ -54,8 +55,8 @@ export function UeberUnsPage() {
             <div className="bg-navy-800 rounded-3xl p-3 border border-navy-700 shadow-2xl relative overflow-hidden">
               <div className="aspect-[4/5] rounded-2xl overflow-hidden relative">
                 <img 
-                  src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?q=80&w=1200&auto=format&fit=crop" 
-                  alt="Amar Bektasevic B&B Connect" 
+                  src={amarImg} 
+                  alt="Amar Bektašević – Geschäftsführer B&B Connect" 
                   className="w-full h-full object-cover grayscale"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-900/40 to-transparent" />

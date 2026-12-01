@@ -1,4 +1,9 @@
-import glasfaserImg from '../assets/images/glasfaser_service_work_1795273843561.jpg';
+import glasfaserImg from '../assets/images/glasfaser_kategorie.jpg';
+import glasfaserMontageImg from '../assets/images/glasfaser_montage.jpg';
+import glasfaserSpleissenImg from '../assets/images/glasfaser_spleissen.jpg';
+import glasfaserEinblasenImg from '../assets/images/glasfaser_einblasen.jpg';
+import glasfaserOtdrImg from '../assets/images/glasfaser_otdr.jpg';
+import glasfaserAktivierungImg from '../assets/images/glasfaser_aktivierung.jpg';
 import tiefbauImg from '../assets/images/tiefbau_service_work_1795273844419.jpg';
 import ladeinfrastrukturImg from '../assets/images/ladeinfrastruktur_service_work_1795273843761.jpg';
 import { Language } from '../i18n/translations';
@@ -61,7 +66,7 @@ export const serviceCatalog: ServiceCategory[] = [
       {
         slug: 'glasfasermontage',
         code: '1.1',
-        image: glasfaserImg,
+        image: glasfaserMontageImg,
         content: {
           de: {
             title: 'Glasfasermontage (HÜP, NT, APL)',
@@ -136,7 +141,7 @@ export const serviceCatalog: ServiceCategory[] = [
       {
         slug: 'glasfaserspleissen',
         code: '1.2',
-        image: glasfaserImg,
+        image: glasfaserSpleissenImg,
         content: {
           de: {
             title: 'Glasfaserspleißen (HÜP, DP, NVT, POP, MUFFE)',
@@ -211,7 +216,7 @@ export const serviceCatalog: ServiceCategory[] = [
       {
         slug: 'glasfaser-einblasarbeiten',
         code: '1.3',
-        image: glasfaserImg,
+        image: glasfaserEinblasenImg,
         content: {
           de: {
             title: 'Glasfaser-Einblasarbeiten',
@@ -286,7 +291,7 @@ export const serviceCatalog: ServiceCategory[] = [
       {
         slug: 'otdr-messungen',
         code: '1.4',
-        image: glasfaserImg,
+        image: glasfaserOtdrImg,
         content: {
           de: {
             title: 'OTDR-Messungen',
@@ -361,7 +366,7 @@ export const serviceCatalog: ServiceCategory[] = [
       {
         slug: 'aktivierung-entstoerung',
         code: '1.5',
-        image: glasfaserImg,
+        image: glasfaserAktivierungImg,
         content: {
           de: {
             title: 'Aktivierung und Entstörung',

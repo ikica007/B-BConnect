@@ -2,6 +2,7 @@ import { ArrowUpRight, MapPin, Users, Calendar, ExternalLink } from 'lucide-reac
 import { TextRoll } from './TextRoll';
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../context/LanguageContext';
+import amarImg from '../assets/images/amar_bektasevic.jpg';
 
 export function About() {
   const { t } = useLanguage();
@@ -33,8 +34,8 @@ export function About() {
               <div className="aspect-[4/5] rounded-2xl overflow-hidden relative">
                 <div className="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-900/40 to-transparent z-10" />
                 <img 
-                  src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?q=80&w=1200&auto=format&fit=crop" 
-                  alt="B&B Connect Glasfaser Expertise" 
+                  src={amarImg} 
+                  alt="Amar Bektašević – Geschäftsführer B&B Connect" 
                   className="w-full h-full object-cover grayscale opacity-80 group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"
                 />
                 
